@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n=0 the total size is 7. The empty partition has no multiplicity blocks and admits the unique empty marking. A part of multiplicity one has the unique mark indexed by Fin 1.",
+      "clause": "marked-occurrences",
+      "conclusion": "The dependent function keeps the marking choices for the different sizes independent.",
+      "definitions": "The size of a finite index type equals the number of occurrences in that size block.",
+      "dependencies": "The frozen Lean target imports only Mathlib. At TrureTuring commit 83f09341cbb0bcc9a12ebf34cc5329ef751faf20, DesignatedSummands.marked_count_coeff supplies the counting identity. Xiao's written proof uses Radu's criterion and 51 exact integer coefficient checks.",
+      "hypotheses": "Membership in the partition and its support limits the choices to present positive sizes.",
+      "nonvacuity": "For every n, the ordered triple with the singleton partition of size 12n+7 in its first component and two empty partitions belongs to the counted family.",
+      "quantifiers": "The marking choice is made once for each distinct size within each component.",
+      "scope_and_credit": "Daniel Yaqubi and Madjid Mirzavaziri proposed the congruence in v1. Their v2 Remark 6.6 credits Hao Xiao. Xiao proves the full congruence in Theorem 1(2) of DOI 10.5281/zenodo.24621558. The fixed TrureTuring declaration supplies the coefficient identity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=0 the total size is 7. The empty partition has no multiplicity blocks and admits the unique empty marking. A part of multiplicity one has the unique mark indexed by Fin 1.",
+      "clause": "ordered-total",
+      "conclusion": "An element consists of one marked partition of the assigned size at every position.",
+      "definitions": "The finitely supported antidiagonal restricts the size assignment to the indexed positions and fixes the sum.",
+      "dependencies": "The frozen Lean target imports only Mathlib. At TrureTuring commit 83f09341cbb0bcc9a12ebf34cc5329ef751faf20, DesignatedSummands.marked_count_coeff supplies the counting identity. Xiao's written proof uses Radu's criterion and 51 exact integer coefficient checks.",
+      "hypotheses": "The allowed sizes include zero, so every ordered assignment with the correct total is included.",
+      "nonvacuity": "For every n, the ordered triple with the singleton partition of size 12n+7 in its first component and two empty partitions belongs to the counted family.",
+      "quantifiers": "The finite range indexes all k component positions, with k fixed to three in the target.",
+      "scope_and_credit": "Daniel Yaqubi and Madjid Mirzavaziri proposed the congruence in v1. Their v2 Remark 6.6 credits Hao Xiao. Xiao proves the full congruence in Theorem 1(2) of DOI 10.5281/zenodo.24621558. The fixed TrureTuring declaration supplies the coefficient identity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=0 the total size is 7. The empty partition has no multiplicity blocks and admits the unique empty marking. A part of multiplicity one has the unique mark indexed by Fin 1.",
+      "clause": "count",
+      "conclusion": "At k=3 the cardinality equals the coefficient of degree m in the cube of the series from Definition 2.1.",
+      "definitions": "Nat.card gives the cardinality of the marked tuple type, which is finite for fixed k and m.",
+      "dependencies": "The frozen Lean target imports only Mathlib. At TrureTuring commit 83f09341cbb0bcc9a12ebf34cc5329ef751faf20, DesignatedSummands.marked_count_coeff supplies the counting identity. Xiao's written proof uses Radu's criterion and 51 exact integer coefficient checks.",
+      "hypotheses": "The definition permits all assignments and marking choices with the specified total size.",
+      "nonvacuity": "For every n, the ordered triple with the singleton partition of size 12n+7 in its first component and two empty partitions belongs to the counted family.",
+      "quantifiers": "The count uses the entire finite family for each given tuple length and total size.",
+      "scope_and_credit": "Daniel Yaqubi and Madjid Mirzavaziri proposed the congruence in v1. Their v2 Remark 6.6 credits Hao Xiao. Xiao proves the full congruence in Theorem 1(2) of DOI 10.5281/zenodo.24621558. The fixed TrureTuring declaration supplies the coefficient identity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=0 the total size is 7. The empty partition has no multiplicity blocks and admits the unique empty marking. A part of multiplicity one has the unique mark indexed by Fin 1.",
+      "clause": "progression",
+      "conclusion": "The divisibility test therefore applies to every term of the residue-seven progression.",
+      "definitions": "The degree in the target is obtained by multiplying the index by twelve and adding seven.",
+      "dependencies": "The frozen Lean target imports only Mathlib. At TrureTuring commit 83f09341cbb0bcc9a12ebf34cc5329ef751faf20, DesignatedSummands.marked_count_coeff supplies the counting identity. Xiao's written proof uses Radu's criterion and 51 exact integer coefficient checks.",
+      "hypotheses": "The natural-number index imposes exactly the lower bound of zero.",
+      "nonvacuity": "For every n, the ordered triple with the singleton partition of size 12n+7 in its first component and two empty partitions belongs to the counted family.",
+      "quantifiers": "Lean's universal quantifier over the naturals ranges over every nonnegative integer.",
+      "scope_and_credit": "Daniel Yaqubi and Madjid Mirzavaziri proposed the congruence in v1. Their v2 Remark 6.6 credits Hao Xiao. Xiao proves the full congruence in Theorem 1(2) of DOI 10.5281/zenodo.24621558. The fixed TrureTuring declaration supplies the coefficient identity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=0 the total size is 7. The empty partition has no multiplicity blocks and admits the unique empty marking. A part of multiplicity one has the unique mark indexed by Fin 1.",
+      "clause": "divisibility",
+      "conclusion": "Each coefficient in the stated progression is asserted to be a multiple of 81.",
+      "definitions": "Natural-number divisibility by 3^4 expresses congruence to zero modulo 81.",
+      "dependencies": "The frozen Lean target imports only Mathlib. At TrureTuring commit 83f09341cbb0bcc9a12ebf34cc5329ef751faf20, DesignatedSummands.marked_count_coeff supplies the counting identity. Xiao's written proof uses Radu's criterion and 51 exact integer coefficient checks.",
+      "hypotheses": "The right-hand side is the natural cardinality for three marked partitions at total size 12n+7.",
+      "nonvacuity": "For every n, the ordered triple with the singleton partition of size 12n+7 in its first component and two empty partitions belongs to the counted family.",
+      "quantifiers": "The divisibility assertion is inside the universal quantifier over the progression index.",
+      "scope_and_credit": "Daniel Yaqubi and Madjid Mirzavaziri proposed the congruence in v1. Their v2 Remark 6.6 credits Hao Xiao. Xiao proves the full congruence in Theorem 1(2) of DOI 10.5281/zenodo.24621558. The fixed TrureTuring declaration supplies the coefficient identity.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c119a8e7ac249dd3436a1b6649d1a69e0dd03d449f04b660041bd18baa48679d",
+  "repository": "lean4human/L4H-20261208-083127-5609-YaqubiMirzavaziriDesignatedSummandsConjecture64aSeven",
+  "reviewer_operation": "site-review-V_UlRC8svXLWE2TR33dE31JulxnjyodglscoTDg6uGA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five anchors cover the individual occurrence choices, the ordered size-constrained tuple, its cardinality, the nonnegative index and the exact modulus and progression. Definition 2.1 and the first congruence of Conjecture 6.4(a) agree across v1 and v2. The frozen manuscript, both published languages and the exact Lean target preserve these clauses.",
+  "source_digest": "794712e45b1aa2043dab3ca5ce2b77e31efe1f501544cb7c4f043b1f914ab661",
+  "target_id": "proposition"
+}
