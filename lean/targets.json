@@ -24,6 +24,30 @@
           "value": "该同余表明，模 $12$ 余 $7$ 的整个进程上，三元标记分拆组数均能被 $81$ 整除。"
         }
       },
+      "review": {
+        "boundary_cases": "At n=0 the total size is 7. The empty partition has no multiplicity blocks and admits the unique empty marking. A part of multiplicity one has the unique mark indexed by Fin 1.",
+        "correspondence": {
+          "conclusion": "At every index n, the natural number A_3 evaluated at 12n+7 is divisible by 3^4, which equals 81.",
+          "correspondence": "The finite cardinality counts the same ordered triples as Definition 2.1. The integer coefficient of the cube of its generating function equals that cardinality by the fixed upstream coefficient identity. Congruence to zero modulo 81 is exactly natural-number divisibility by 81.",
+          "definitions": "Each component is a partition into positive parts. For each distinct size in that partition, Fin of its multiplicity chooses the designated occurrence. The ordered tuple is indexed by Finset.range 3, with sizes summing to the stated total, and Nat.card counts the finite type.",
+          "hypotheses": "The progression index ranges over all natural numbers including zero. There are three ordered components. Parts may be any positive integers and a component of size zero is the empty partition.",
+          "reviewer": "site-review-V_UlRC8svXLWE2TR33dE31JulxnjyodglscoTDg6uGA",
+          "scope": "This target is the first congruence of part (a). The progression 12n+11 is a separate clause in part (a), and parts (b) and (c) change the tuple count, progression or modulus. The paper's target here is the asserted divisibility.",
+          "source_statement": "Daniel Yaqubi and Madjid Mirzavaziri, arXiv:2611.05623v2, §6, Conjecture 6.4(a), first congruence on printed page 19. The same congruence occurs in v1. Definition 2.1 on page 2 defines A_k, and v2 Remark 6.6 on page 20 credits Hao Xiao."
+        },
+        "dependencies": "The frozen Lean target imports only Mathlib. At TrureTuring commit 83f09341cbb0bcc9a12ebf34cc5329ef751faf20, DesignatedSummands.marked_count_coeff supplies the counting identity. Xiao's written proof uses Radu's criterion and 51 exact integer coefficient checks.",
+        "domains": "The index and component sizes are natural numbers. The three positions are distinguished. Each partition has positive part sizes and each marked position is chosen within its own multiplicity block.",
+        "evidence": {
+          "audit_sha256": "f1a2f76a968911ca06cbdd3fcf49db0a42b6c21375223eb6021adcbba0db282c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c119a8e7ac249dd3436a1b6649d1a69e0dd03d449f04b660041bd18baa48679d"
+        },
+        "nonvacuity": "For every n, the ordered triple with the singleton partition of size 12n+7 in its first component and two empty partitions belongs to the counted family.",
+        "preparer": "site-publication-acefda56e9b6bc0880e4b24dd0a5122abdac1dd1",
+        "reviewer": "site-review-V_UlRC8svXLWE2TR33dE31JulxnjyodglscoTDg6uGA",
+        "source_sha256": "794712e45b1aa2043dab3ca5ce2b77e31efe1f501544cb7c4f043b1f914ab661",
+        "target_digest": "f16b1d9001ce7ff3d061ef4e6e804eaf309cb0f705f31f1320b6c646ff06f03d"
+      },
       "source": {
         "authors": [
           "Daniel Yaqubi",
@@ -35,7 +59,7 @@
         "revision": "acefda56e9b6bc0880e4b24dd0a5122abdac1dd1",
         "sha256": "794712e45b1aa2043dab3ca5ce2b77e31efe1f501544cb7c4f043b1f914ab661"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f16b1d9001ce7ff3d061ef4e6e804eaf309cb0f705f31f1320b6c646ff06f03d"
     }
   }
