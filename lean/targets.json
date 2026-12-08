@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-083127-5609-YaqubiMirzavaziriDesignatedSummandsConjecture64aSeven",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $A_3(m)$ count ordered triples of partitions with designated summands of total size $m$. Prove that for every integer $n\\ge 0$,\n\n$$\n3^4 \\mid A_3(12n+7).\n$$",
+          "title": "Yaqubi–Mirzavaziri Conjecture 6.4(a) for the designated-summand counts A₃(12n+7)",
+          "value": "The congruence exhibits uniform divisibility by $81$ on the residue class $7$ modulo $12$ for marked triples."
+        },
+        "zh": {
+          "statement": "令 $A_3(m)$ 为总大小为 $m$ 的有序三元标记分拆组数。证明对每个整数 $n\\ge 0$，\n\n$$\n3^4 \\mid A_3(12n+7).\n$$",
+          "title": "Yaqubi–Mirzavaziri 猜想 6.4(a) 中标记分拆组数 A₃(12n+7) 的整除性",
+          "value": "该同余表明，模 $12$ 余 $7$ 的整个进程上，三元标记分拆组数均能被 $81$ 整除。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Daniel Yaqubi",
+          "Madjid Mirzavaziri"
+        ],
+        "locator": "arXiv:2611.05623v2, §6, Conjecture 6.4(a), first congruence, printed p. 19. The target is 3^4 ∣ A_3(12n+7) for every n ≥ 0. The counting function is given in §2, Definition 2.1, p. 2.",
+        "path": "README.md",
+        "prior_credit": "Daniel Yaqubi and Madjid Mirzavaziri posed the congruence in arXiv:2611.05623v1. Their v2 Remark 6.6 credits Hao Xiao. Xiao's Theorem 1(2) proves divisibility by 81 for every n ≥ 0 in both progressions 12n+7 and 12n+11, with A_k defined by the same generating function as in Definition 2.1. In §3 and Table 1, Radu's lemma reduces the 12n+7 assertion to the coefficients for 0 ≤ n ≤ 50, which Xiao verifies in exact arithmetic.",
+        "revision": "acefda56e9b6bc0880e4b24dd0a5122abdac1dd1",
+        "sha256": "794712e45b1aa2043dab3ca5ce2b77e31efe1f501544cb7c4f043b1f914ab661"
+      },
+      "state": "preparing",
+      "target_digest": "f16b1d9001ce7ff3d061ef4e6e804eaf309cb0f705f31f1320b6c646ff06f03d"
+    }
+  }
 }
